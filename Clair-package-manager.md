@@ -4,8 +4,8 @@
 | rpm | finish | [rpm.go](https://github.com/coreos/clair/blob/master/worker/detectors/packages/rpm.go) |
 | dpkg | finish | [dpkg.go](https://github.com/coreos/clair/blob/master/worker/detectors/packages/dpkg.go) |
 | pacman | under review | [PR#60](https://github.com/coreos/clair/pull/60) |
-| npm | new |  |
-| pip | new |  |
+| Node | in progress | [npm.go](https://github.com/liangchenye/clair/blob/pkg/worker/detectors/packages/npm.go) |
+| python | new |  |
 | gem | new |  |
 
 ###Status
